@@ -4,7 +4,9 @@
 
 Permite convertir, unir, dividir, proteger, optimizar y visualizar documentos PDF, Word, Excel, PowerPoint e Imágenes directamente en tu PC Windows a través de un **archivo ejecutable nativo (.exe)** y en cualquier celular Android conectado a la misma red WiFi, con absoluta privacidad y sin subir archivos a la nube.
 
+
 ---
+
 
 ## 🌟 Identidad y Créditos
 - **Aplicación:** ConversorG PRO
@@ -14,7 +16,9 @@ Permite convertir, unir, dividir, proteger, optimizar y visualizar documentos PD
 - **Gama Visual:** Tonos cálidos tipo hueso, amarillo claro / oro champán y verde Rolex.
 - **Plataformas:** PC Windows (.EXE nativo, .BAT, .VBS) y Android (PWA / Web Local WiFi).
 
+
 ---
+
 
 ## 💻 El Ejecutable Windows (`ConversorG.exe`): ¿Cómo funciona y cómo iniciarlo?
 
@@ -29,7 +33,9 @@ Para la máxima comodidad en entornos Windows, la aplicación incluye un archivo
    - **`ConversorG.bat`:** Ideal si deseas ver el banner de bienvenida oficial, la dirección IP local de tu red y el **código QR interactivo** directamente dibujado en la consola para escanearlo con el móvil.
    - **`ConversorG.vbs`:** Script visual silencioso que ejecuta el servidor y abre el navegador sin interacción de teclado.
 
+
 ---
+
 
 ## 📱 Conexión Móvil en Celulares Android
 
@@ -39,45 +45,9 @@ El botón **"Celular WiFi"** ofrece dos opciones de QR:
 2. **Red local del PC:** Selecciona **"Usar red local del PC"** para abrir la copia instalada en el PC. Las conversiones también se ejecutan en el navegador del celular. Requiere que celular y PC estén en la misma Wi-Fi, que la red permita comunicación entre dispositivos y que Windows Firewall permita Node.js en redes privadas. Este enlace debe usar una IP como `http://192.168.1.40:3000`, nunca `localhost` ni `127.0.0.1`.
 3. Escanea el QR con la cámara del celular. Para instalar la versión online, abre el menú de Chrome (`⋮`) y elige **"Agregar a la pantalla principal"**.
 
----
-
-## 🌐 Publicación Gratuita en GitHub Pages (100% en el Navegador)
-
-¡ConversorG ahora está adaptado con motor **Client-Side**! Esto significa que las 14 conversiones se procesan directamente en la memoria del navegador del usuario (PC o celular) sin necesidad de un servidor Node.js activo, permitiéndote alojarlo **100% gratis en GitHub Pages**:
-
-### Pasos para Activar GitHub Pages en tu Repositorio:
-1. **Sube tus cambios a GitHub:**
-   ```bash
-   git push origin main
-   ```
-2. Entra a tu repositorio en GitHub: [https://github.com/EstivenG1/ConversorPdf](https://github.com/EstivenG1/ConversorPdf)
-3. Ve a la pestaña **Settings** (Configuración) arriba a la derecha.
-4. En el menú lateral izquierdo, haz clic en **Pages**.
-5. En la sección **Build and deployment**:
-   - **Source:** *Deploy from a branch*
-   - **Branch:** Selecciona **`main`** y la carpeta **`/(root)`**.
-   - Haz clic en **Save** (Guardar).
-6. En 1 o 2 minutos, GitHub te entregará el enlace público mundial de tu aplicación (por ejemplo: `https://estiveng1.github.io/ConversorPdf/`).
-7. ¡Cualquier persona desde cualquier PC o celular del mundo podrá entrar y convertir documentos al instante sin costo alguno!
 
 ---
 
-## 🎨 Paleta de Colores y Experiencia Visual
-
-Diseñada pensando en el confort visual, la calidez y el lujo sobrio:
-- **Modo Claro (Predeterminado):**
-  - **Fondo:** Tono hueso e ivory cálido (`#F7F4EB`), suave para la vista.
-  - **Tarjetas y Superficies:** Blanco marfil pulido con sutiles bordes lino (`#E2D9C8`).
-  - **Acentos Principales:** Verde Rolex oficial (`#006039`) y amarillo claro / oro champán (`#C5A059`, `#F4E8C1`).
-  - **Tipografía:** Carbón profundo esmeralda (`#141E1A`), brindando un contraste óptimo y distinguido.
-- **Modo Oscuro:**
-  - **Fondo:** Obsidiana esmeralda profunda (`#08110D`).
-  - **Tarjetas:** Cristal esmeralda nocturno con desenfoque glassmorphism.
-  - **Acentos:** Verde Rolex de alto contraste (`#0A8B55`) y oro champán luminoso (`#DFBA73`).
-  - **Tipografía:** Hueso puro brillante (`#F7F4EB`).
-- **Selector de Tema:** Botón de un solo clic en la cabecera (icono de luna / sol) que memoriza tu preferencia automáticamente.
-
----
 
 ## 🚀 Catálogo de Funciones (14 Conversores y Herramientas)
 
@@ -91,9 +61,13 @@ Diseñada pensando en el confort visual, la calidez y el lujo sobrio:
 7. **PDF a PowerPoint (.pptx):** Convierte el PDF en una presentación PowerPoint 16:9 con diapositiva de portada y secciones organizadas.
 8. **PowerPoint (.pptx) a PDF:** Transforma presentaciones de diapositivas PPTX en un documento PDF listo para compartir.
 
+
+
 ### 🖼️ Conversores de Imagen
 9. **JPG / Fotos a PDF:** Convierte fotos e imágenes (JPG, PNG, WebP) a PDF con opciones de ajuste al tamaño de imagen o página A4 con márgenes.
 10. **PDF a JPG (ZIP):** Exporta cada página de tu PDF como imagen individual de alta resolución empaquetadas en un archivo comprimido ZIP.
+
+
 
 ### 🛠️ Herramientas de Optimización y Edición
 11. **Comprimir PDF:** Optimiza la estructura interna. El ahorro depende del contenido; la aplicación informa si el archivo no quedó más pequeño, algo habitual en PDFs que ya tienen imágenes comprimidas.
@@ -103,8 +77,7 @@ Diseñada pensando en el confort visual, la calidez y el lujo sobrio:
 15. **Historial de Actividad Persistente:** Registra cada conversión con fecha, hora, tamaño original, tamaño final, porcentaje de ahorro y acciones inmediatas.
 16. **Diagnóstico de errores:** Explica posibles causas en español y permite copiar datos técnicos de la página, la operación, los archivos y las librerías, sin incluir su contenido.
 
-Los archivos convertidos se descargan directamente. La previsualización integrada se retiró porque no interpretaba correctamente formatos de Office y podía mostrarlos como una pantalla negra.
-La compresión no rasteriza ni reduce la calidad de las imágenes; si un PDF ya está optimizado, puede conservar o aumentar ligeramente su tamaño.
+
 
 ---
 
@@ -136,13 +109,6 @@ Conversor PDF/
 
 ---
 
-## 🧪 Pruebas Automatizadas
-Para verificar que todas las funciones de conversión operan al 100%:
-```powershell
-node test_conversions.js
-```
-
----
 
 ## 👤 Créditos y Enlaces del Creador
 
